@@ -1,0 +1,28 @@
+# 系列图统一样式配置模板（单一来源，全部图从本配置取样式）
+# 新增/替换图稿时沿用本配置，不另起一套。
+
+colors:
+  primary: "#0072B2"        # 主色（色盲友好 Okabe-Ito）
+  secondary: "#D55E00"      # 次色
+  accent: "#009E73"         # 强调色
+  text: "#000000"           # 文字色
+  background: "#FFFFFF"     # 背景色
+  gray: "#999999"           # 中性灰
+
+font:
+  family: "Arial"           # 字体（若中文则显式指定可用中文字体）
+  size_min: 8               # 最小字号 pt
+  title_size: 11            # 标题字号 pt
+
+stroke:
+  width: 1.0                # 主线宽
+  node_outline: 0.75        # 节点描边线宽
+  arrow: 1.0                # 箭头线宽
+
+icons:
+  style: "flat"             # 图标风格：flat / line / filled
+  corner_radius: 2          # 圆角
+
+panels:
+  label_format: "(a)"       # 面板编号格式
+  label_position: "top-left"

@@ -1,0 +1,11 @@
+{
+  "objects": [
+    {
+      "object_id": "example_cell",
+      "science_meaning": "细胞",
+      "asset": "assets/cell.svg",
+      "count": 12
+    }
+  ],
+  "_说明": "object_id 稳定可追溯；asset 指向实际素材；count 与图稿中该对象出现次数一致。新增/替换图稿沿用同一 object_id -> asset 映射。"
+}
